@@ -40,7 +40,7 @@ async function writeRawFile(file, content) {
 function writeTextFile(file, content) {
   return writeRawFile(
     file,
-    '// Generated file, do NOT edit' + '\n\n' + content + '\n',
+    '// Generated file, do NOT edit\n\n' + content + '\n',
   )
 }
 
