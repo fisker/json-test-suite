@@ -63,6 +63,9 @@
       "text"
     ]
   },
+  "resolutions": {
+    "typescript": "6.0.3"
+  },
   "devDependencies": {
     "@fisker/eslint-config": "15.2.0",
     "@fisker/lint-staged-config": "3.3.5",
